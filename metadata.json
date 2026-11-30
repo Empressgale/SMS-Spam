@@ -1,0 +1,6 @@
+{
+  "name": "SMS Spam Feature Extraction Lab",
+  "description": "Comparative analysis of Bag-of-Words, TF-IDF, and N-gram feature extraction across Naive Bayes, SVM, and Logistic Regression for SMS spam classification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
